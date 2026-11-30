@@ -1,0 +1,20 @@
+{
+  "audio": "extracted_20261130_090000_526e235a_mp3.mp3",
+  "script": [
+    {
+      "start": 31.0,
+      "end": 34.0,
+      "text": "What changed your mind suddenly? 갑자기 왜 마음이 바뀐 거야?"
+    },
+    {
+      "start": 40.0,
+      "end": 42.0,
+      "text": "I want to make foreign friends. 외국인 친구를 사귀고 싶어."
+    }
+  ],
+  "episode_num": 2858,
+  "category": "가정",
+  "subtitle": "영어 배우기로 결심한 딸",
+  "date": "2026.11.30",
+  "mp3_url": "https://pub-ef5af61fc5564c098e8eef8a73ed3fac.r2.dev/2858_가정_영어_배우기로_결심한_딸_20261130.mp3"
+}
