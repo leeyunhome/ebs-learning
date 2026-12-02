@@ -1,0 +1,30 @@
+{
+  "audio": "extracted_20261202_090000_0a17c986_mp3.mp3",
+  "script": [
+    {
+      "start": 0,
+      "end": 7.0,
+      "text": "My dog peed all over the sofa. 저희 강아지가 소파에 오줌을 다 싸놨어요."
+    },
+    {
+      "start": 13.0,
+      "end": 19.0,
+      "text": "Can you remove the smell too? 냄새도 제거해 주실 수 있나요?"
+    },
+    {
+      "start": 22.0,
+      "end": 27.0,
+      "text": "We can get rid of the stains and odors. 얼룩과 냄새 모두 제거해 드릴 수 있어요."
+    },
+    {
+      "start": 37.0,
+      "end": 42.0,
+      "text": "But fabric sofas are not easy to clean. 하지만 패브릭 소파는 청소하기가 쉽지 않아요."
+    }
+  ],
+  "episode_num": 2860,
+  "category": "직업",
+  "subtitle": "패브릭 소파는 도저히 안 되겠어",
+  "date": "2026.12.02",
+  "mp3_url": "https://pub-ef5af61fc5564c098e8eef8a73ed3fac.r2.dev/2860_직업_패브릭_소파는_도저히_안_되겠어_20261202.mp3"
+}
