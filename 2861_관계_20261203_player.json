@@ -1,0 +1,30 @@
+{
+  "audio": "extracted_20261203_090000_2b624934_mp3.mp3",
+  "script": [
+    {
+      "start": 0,
+      "end": 6.0,
+      "text": "Why did you leave the group chat? 단톡방은 왜 나갔어?"
+    },
+    {
+      "start": 9.0,
+      "end": 19.0,
+      "text": "Honestly, I feel uncomfortable around Wendy. 솔직히 웬디랑 같이 있으면 좀 불편해."
+    },
+    {
+      "start": 25.0,
+      "end": 29.0,
+      "text": "She always brags about her grades and… 걔는 맨날 자기 성적 자랑만 하고..."
+    },
+    {
+      "start": 30.0,
+      "end": 43.0,
+      "text": "I think you're judging her too quickly. 네가 걔를 너무 섣불리 판단하는 것 같아."
+    }
+  ],
+  "episode_num": 2861,
+  "category": "관계",
+  "subtitle": "",
+  "date": "2026.12.03",
+  "mp3_url": "https://pub-ef5af61fc5564c098e8eef8a73ed3fac.r2.dev/2861_관계_20261203.mp3"
+}
