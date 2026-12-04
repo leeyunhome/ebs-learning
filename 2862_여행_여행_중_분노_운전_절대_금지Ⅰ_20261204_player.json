@@ -1,0 +1,35 @@
+{
+  "audio": "extracted_20261204_090000_9770b44a_mp3.mp3",
+  "script": [
+    {
+      "start": 0,
+      "end": 1.78,
+      "text": "He didn't even signal. 깜빡이도 안 켰잖아."
+    },
+    {
+      "start": 5.12,
+      "end": 6.54,
+      "text": "Yeah, let's finish the mission. 네, 우리 미션이나 마저 해요."
+    },
+    {
+      "start": 7.54,
+      "end": 9.54,
+      "text": "Don't be angry at that person. 저 사람한테 화내지 마세요."
+    },
+    {
+      "start": 10.34,
+      "end": 12.94,
+      "text": "Dad, stop honking at him. 아빠, 경적 좀 그만 울려요."
+    },
+    {
+      "start": 13.06,
+      "end": 15.54,
+      "text": "The second one, it might be a bit of a panic. 두 번째는 좀 당황스러울 수도 있어요."
+    }
+  ],
+  "episode_num": 2862,
+  "category": "여행",
+  "subtitle": "여행 중 분노 운전 절대 금지Ⅰ",
+  "date": "2026.12.04",
+  "mp3_url": "https://pub-ef5af61fc5564c098e8eef8a73ed3fac.r2.dev/2862_여행_여행_중_분노_운전_절대_금지Ⅰ_20261204.mp3"
+}
