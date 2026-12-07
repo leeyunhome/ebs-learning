@@ -1,0 +1,30 @@
+{
+  "audio": "extracted_20261207_090000_cc2f24f0_mp3.mp3",
+  "script": [
+    {
+      "start": 0,
+      "end": 9.0,
+      "text": "Mom, I'm so stressed about my finals. 엄마, 기말고사 때문에 너무 스트레스 받아."
+    },
+    {
+      "start": 13.0,
+      "end": 21.0,
+      "text": "Take a 30 minute walk outside. 밖에 나가서 30분 정도 산책해 봐."
+    },
+    {
+      "start": 25.0,
+      "end": 29.0,
+      "text": "It will help you focus, trust me. 집중하는 데 도움 될 거야, 엄마 말 믿어봐."
+    },
+    {
+      "start": 39.0,
+      "end": 43.0,
+      "text": "The problem is, it's minus 10 degrees outside. 문제는 밖이 영하 10도라는 거야."
+    }
+  ],
+  "episode_num": 2863,
+  "category": "가정",
+  "subtitle": "기말고사 공부 중 집중이 안 된다면",
+  "date": "2026.12.07",
+  "mp3_url": "https://pub-ef5af61fc5564c098e8eef8a73ed3fac.r2.dev/2863_가정_기말고사_공부_중_집중이_안_된다면_20261207.mp3"
+}
