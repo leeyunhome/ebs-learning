@@ -1,0 +1,30 @@
+{
+  "audio": "extracted_20261209_090000_85833802_mp3.mp3",
+  "script": [
+    {
+      "start": 0,
+      "end": 7.0,
+      "text": "Please take everything out of your pockets. 주머니에 있는 거 다 꺼내 주세요."
+    },
+    {
+      "start": 11.0,
+      "end": 20.0,
+      "text": "Oh, I forgot to take out my wallet. 아, 지갑 꺼내는 걸 깜빡했네요."
+    },
+    {
+      "start": 25.0,
+      "end": 29.0,
+      "text": "Can I take my phone with me? 휴대폰은 가지고 가도 되나요?"
+    },
+    {
+      "start": 37.0,
+      "end": 44.0,
+      "text": "I'm afraid not. I can keep it for you. 죄송하지만 안 됩니다. 제가 보관해 드릴게요."
+    }
+  ],
+  "episode_num": 2865,
+  "category": "직업",
+  "subtitle": "롤러코스터 탈 때 주의할 점",
+  "date": "2026.12.09",
+  "mp3_url": "https://pub-ef5af61fc5564c098e8eef8a73ed3fac.r2.dev/2865_직업_롤러코스터_탈_때_주의할_점_20261209.mp3"
+}
