@@ -1,0 +1,30 @@
+{
+  "audio": "extracted_20261210_090000_805533d3_mp3.mp3",
+  "script": [
+    {
+      "start": 0,
+      "end": 7.0,
+      "text": "Wendy, do you have a minute to talk? 웬디, 잠깐 얘기 좀 할 수 있어?"
+    },
+    {
+      "start": 11.0,
+      "end": 18.0,
+      "text": "Sure, what's up? Is something wrong? 그럼, 무슨 일이야? 무슨 문제라도 있어?"
+    },
+    {
+      "start": 24.0,
+      "end": 29.0,
+      "text": "I think I misjudged you, so I want to apologize. 내가 널 오해했던 것 같아서 사과하고 싶어."
+    },
+    {
+      "start": 29.0,
+      "end": 42.0,
+      "text": "That's okay, I'm glad you brought it up. 괜찮아, 먼저 말 꺼내줘서 고마워."
+    }
+  ],
+  "episode_num": 2866,
+  "category": "관계",
+  "subtitle": "",
+  "date": "2026.12.10",
+  "mp3_url": "https://pub-ef5af61fc5564c098e8eef8a73ed3fac.r2.dev/2866_관계_20261210.mp3"
+}
