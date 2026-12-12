@@ -1,0 +1,30 @@
+{
+  "audio": "extracted_20261211_090000_2102687e_mp3.mp3",
+  "script": [
+    {
+      "start": 0,
+      "end": 6.4,
+      "text": "He didn't do it on purpose. 일부러 그런 건 아니네."
+    },
+    {
+      "start": 8.4,
+      "end": 17.4,
+      "text": "Oh, he just turned on his hazards. 아, 방금 비상등 켰어."
+    },
+    {
+      "start": 22.4,
+      "end": 27.4,
+      "text": "You're right. Maybe he was in a hurry. 그러네. 급한 일이 있었나 봐."
+    },
+    {
+      "start": 37.4,
+      "end": 40.4,
+      "text": "You're forgiving him just like that? 그렇게 쉽게 용서한다고?"
+    }
+  ],
+  "episode_num": 2867,
+  "category": "여행",
+  "subtitle": "여행 중 분노 운전 절대 금지Ⅱ",
+  "date": "2026.12.11",
+  "mp3_url": "https://pub-ef5af61fc5564c098e8eef8a73ed3fac.r2.dev/2867_여행_여행_중_분노_운전_절대_금지Ⅱ_20261211.mp3"
+}
