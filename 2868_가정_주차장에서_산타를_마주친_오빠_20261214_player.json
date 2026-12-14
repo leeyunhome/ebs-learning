@@ -1,0 +1,35 @@
+{
+  "audio": "extracted_20261214_090000_ff5ff256_mp3.mp3",
+  "script": [
+    {
+      "start": 0,
+      "end": 5.34,
+      "text": "Do you think Santa is real? 너 산타가 진짜 있다고 생각해?"
+    },
+    {
+      "start": 9.1,
+      "end": 12.7,
+      "text": "Of course he's real. I've met him before. 당연히 진짜지. 나 예전에 만나본 적도 있어."
+    },
+    {
+      "start": 24.04,
+      "end": 26.26,
+      "text": "What? How did you meet Santa? 뭐? 네가 산타를 어떻게 만났는데?"
+    },
+    {
+      "start": 30.0,
+      "end": 38.54,
+      "text": "In our parking lot. He was looking for a parking spot. 우리 주차장에서. 주차 자리를 찾고 있더라고."
+    },
+    {
+      "start": 49.52,
+      "end": 52.4,
+      "text": "The 그..."
+    }
+  ],
+  "episode_num": 2868,
+  "category": "가정",
+  "subtitle": "주차장에서 산타를 마주친 오빠",
+  "date": "2026.12.14",
+  "mp3_url": "https://pub-ef5af61fc5564c098e8eef8a73ed3fac.r2.dev/2868_가정_주차장에서_산타를_마주친_오빠_20261214.mp3"
+}
