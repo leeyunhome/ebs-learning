@@ -1,0 +1,30 @@
+{
+  "audio": "extracted_20261215_090000_f4cf37bf_mp3.mp3",
+  "script": [
+    {
+      "start": 0,
+      "end": 7.0,
+      "text": "I thought I was going to get frostbite. 동상 걸리는 줄 알았어."
+    },
+    {
+      "start": 7.0,
+      "end": 20.0,
+      "text": "I trusted those reviews too much. 그 리뷰들을 너무 믿었어."
+    },
+    {
+      "start": 20.0,
+      "end": 27.0,
+      "text": "Well, you learned your lesson. 뭐, 이번에 제대로 배웠네."
+    },
+    {
+      "start": 27.0,
+      "end": 47.0,
+      "text": "Always think twice before you buy anything. 앞으로는 뭐 살 때 항상 신중하게 생각해."
+    }
+  ],
+  "episode_num": 2869,
+  "category": "일상",
+  "subtitle": "무용지물 스노보드 글러브Ⅱ",
+  "date": "2026.12.15",
+  "mp3_url": "https://pub-ef5af61fc5564c098e8eef8a73ed3fac.r2.dev/2869_일상_무용지물_스노보드_글러브Ⅱ_20261215.mp3"
+}
