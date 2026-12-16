@@ -1,0 +1,30 @@
+{
+  "audio": "extracted_20261216_090000_d494bdbe_mp3.mp3",
+  "script": [
+    {
+      "start": 0,
+      "end": 9.0,
+      "text": "I want to be a famous chef like you. 저도 셰프님처럼 유명한 셰프가 되고 싶어요."
+    },
+    {
+      "start": 14.0,
+      "end": 21.0,
+      "text": "Do I have to go to culinary school? 요리 학교에 꼭 가야 하나요?"
+    },
+    {
+      "start": 26.0,
+      "end": 29.0,
+      "text": "If people enjoy your food, that's good enough. 사람들이 요리를 맛있게 먹어준다면 그걸로 충분해요."
+    },
+    {
+      "start": 41.0,
+      "end": 47.0,
+      "text": "Create your own recipes and share them online. 자신만의 레시피를 만들어서 온라인에 공유해 보세요."
+    }
+  ],
+  "episode_num": 2870,
+  "category": "직업",
+  "subtitle": "",
+  "date": "2026.12.16",
+  "mp3_url": "https://pub-ef5af61fc5564c098e8eef8a73ed3fac.r2.dev/2870_직업_20261216.mp3"
+}
