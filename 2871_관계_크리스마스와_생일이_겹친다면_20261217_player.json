@@ -1,0 +1,30 @@
+{
+  "audio": "extracted_20261217_090000_7a1920f7_mp3.mp3",
+  "script": [
+    {
+      "start": 0,
+      "end": 7.0,
+      "text": "What are you getting your sister for Christmas? 여동생 크리스마스 선물로 뭐 사 줄 거야?"
+    },
+    {
+      "start": 10.0,
+      "end": 21.0,
+      "text": "Her birthday is on the 24th, so it's tricky. 걔 생일이 24일이라서 좀 애매해."
+    },
+    {
+      "start": 21.0,
+      "end": 36.0,
+      "text": "Lucky you, you can kill two birds with one stone. 운 좋네, 일석이조잖아."
+    },
+    {
+      "start": 41.0,
+      "end": 49.06,
+      "text": "I'm pretty sure I need two stones. 아무래도 난 돌이 두 개 필요할 것 같아."
+    }
+  ],
+  "episode_num": 2871,
+  "category": "관계",
+  "subtitle": "크리스마스와 생일이 겹친다면",
+  "date": "2026.12.17",
+  "mp3_url": "https://pub-ef5af61fc5564c098e8eef8a73ed3fac.r2.dev/2871_관계_크리스마스와_생일이_겹친다면_20261217.mp3"
+}
