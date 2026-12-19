@@ -1,0 +1,30 @@
+{
+  "audio": "extracted_20261218_090000_127d8b00_mp3.mp3",
+  "script": [
+    {
+      "start": 0,
+      "end": 11.2,
+      "text": "could you move me to another seat could you move me to another seat is there a 다른 자리로 옮겨 주실 수 있나요? 다른 자리로 옮겨 주실 수 있나요? 혹시"
+    },
+    {
+      "start": 11.2,
+      "end": 24.82,
+      "text": "problem with your seat is there a problem with your seat it won't recline I think 자리에 문제가 있나요? 자리에 문제가 있나요? 의자가 뒤로 안 젖혀져요. 제 생각엔"
+    },
+    {
+      "start": 24.82,
+      "end": 36.16,
+      "text": "it's broken it won't recline I think it's broken let me check if another seat is 고장 난 것 같아요. 의자가 뒤로 안 젖혀져요. 고장 난 것 같아요. 다른 자리가"
+    },
+    {
+      "start": 36.16,
+      "end": 41.6,
+      "text": "available let me check if another seat is available 있는지 확인해 볼게요. 다른 자리가 있는지 확인해 볼게요."
+    }
+  ],
+  "episode_num": 2872,
+  "category": "여행",
+  "subtitle": "수 시간을 90도로 앉아 비행할 수는 없어",
+  "date": "2026.12.18",
+  "mp3_url": "https://pub-ef5af61fc5564c098e8eef8a73ed3fac.r2.dev/2872_여행_수_시간을_90도로_앉아_비행할_수는_없어_20261218.mp3"
+}
