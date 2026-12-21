@@ -1,0 +1,30 @@
+{
+  "audio": "extracted_20261221_090000_318f3449_mp3.mp3",
+  "script": [
+    {
+      "start": 0,
+      "end": 7.0,
+      "text": "What do you want to do after your finals? 기말고사 끝나고 뭐 하고 싶어?"
+    },
+    {
+      "start": 7.0,
+      "end": 22.0,
+      "text": "I want to sleep in all day. 하루 종일 늦잠 자고 싶어."
+    },
+    {
+      "start": 22.0,
+      "end": 28.0,
+      "text": "Then, I'm going to binge watch Peter's love. 그러고 나서 '피터의 사랑' 정주행할 거야."
+    },
+    {
+      "start": 39.0,
+      "end": 45.0,
+      "text": "Can we go to Mayoland instead? 대신 우리 마요랜드 가면 안 될까?"
+    }
+  ],
+  "episode_num": 2873,
+  "category": "가정",
+  "subtitle": "기말고사 후 다른 계획이 있는 동생",
+  "date": "2026.12.21",
+  "mp3_url": "https://pub-ef5af61fc5564c098e8eef8a73ed3fac.r2.dev/2873_가정_기말고사_후_다른_계획이_있는_동생_20261221.mp3"
+}
