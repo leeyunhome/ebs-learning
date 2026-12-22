@@ -1,0 +1,15 @@
+{
+  "audio": "extracted_20261222_090000_917fff5f_mp3.mp3",
+  "script": [
+    {
+      "start": 30.0,
+      "end": 32.0,
+      "text": "a lot on the math test. 수학 시험에서 많이요."
+    }
+  ],
+  "episode_num": 2874,
+  "category": "일상",
+  "subtitle": "기말고사 평가하는 두 친구",
+  "date": "2026.12.22",
+  "mp3_url": "https://pub-ef5af61fc5564c098e8eef8a73ed3fac.r2.dev/2874_일상_기말고사_평가하는_두_친구_20261222.mp3"
+}
