@@ -1,0 +1,35 @@
+{
+  "audio": "extracted_20261223_090000_c9cfb4a7_mp3.mp3",
+  "script": [
+    {
+      "start": 0,
+      "end": 7.0,
+      "text": "How often do you get a haircut? 머리 얼마나 자주 자르세요?"
+    },
+    {
+      "start": 10.0,
+      "end": 18.0,
+      "text": "Maybe once every six months. Why? 한 6개월에 한 번 정도요. 왜요?"
+    },
+    {
+      "start": 24.0,
+      "end": 27.0,
+      "text": "Well, you have a lot of split ends. 음, 머리끝이 많이 갈라졌거든요."
+    },
+    {
+      "start": 33.0,
+      "end": 37.0,
+      "text": "Could you trim the damaged ends? Thanks. 상한 끝부분 좀 다듬어 주시겠어요? 감사합니다."
+    },
+    {
+      "start": 46.0,
+      "end": 47.0,
+      "text": "Neh. 네."
+    }
+  ],
+  "episode_num": 2875,
+  "category": "직업",
+  "subtitle": "미용실에서 상한 머리 자르기",
+  "date": "2026.12.23",
+  "mp3_url": "https://pub-ef5af61fc5564c098e8eef8a73ed3fac.r2.dev/2875_직업_미용실에서_상한_머리_자르기_20261223.mp3"
+}
