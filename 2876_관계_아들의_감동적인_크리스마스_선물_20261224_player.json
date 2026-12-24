@@ -1,0 +1,35 @@
+{
+  "audio": "extracted_20261224_090000_634f32f2_mp3.mp3",
+  "script": [
+    {
+      "start": 0,
+      "end": 7.0,
+      "text": "These are for you, mom. I'm terrible at wrapping gifts. 엄마, 이거 받으세요. 제가 선물 포장에는 영 소질이 없어서요."
+    },
+    {
+      "start": 15.0,
+      "end": 21.0,
+      "text": "How did you know I needed gloves? 엄마 장갑 필요한 건 어떻게 알았어?"
+    },
+    {
+      "start": 21.0,
+      "end": 36.0,
+      "text": "Your hands are always cold, so... 엄마 손이 항상 차가우시잖아요, 그래서..."
+    },
+    {
+      "start": 39.0,
+      "end": 50.0,
+      "text": "I'm so touched. You're the sweetest son. 너무 감동이야. 우리 아들이 최고네."
+    },
+    {
+      "start": 51.0,
+      "end": 53.0,
+      "text": "Yes. 그럼요."
+    }
+  ],
+  "episode_num": 2876,
+  "category": "관계",
+  "subtitle": "아들의 감동적인 크리스마스 선물",
+  "date": "2026.12.24",
+  "mp3_url": "https://pub-ef5af61fc5564c098e8eef8a73ed3fac.r2.dev/2876_관계_아들의_감동적인_크리스마스_선물_20261224.mp3"
+}
