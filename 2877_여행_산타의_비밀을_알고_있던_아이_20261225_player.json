@@ -1,0 +1,35 @@
+{
+  "audio": "extracted_20261225_090000_c794e1ca_mp3.mp3",
+  "script": [
+    {
+      "start": 0,
+      "end": 8.0,
+      "text": "Did Santa get you something nice this year? 올해 산타 할아버지가 좋은 선물 주셨어?"
+    },
+    {
+      "start": 12.0,
+      "end": 21.0,
+      "text": "Pretty close, he got me the wrong size. 거의 그럴 뻔했는데, 사이즈를 잘못 주셨어."
+    },
+    {
+      "start": 21.0,
+      "end": 35.0,
+      "text": "Bummer, maybe you can exchange it. 아쉽네, 교환할 수 있을지도 몰라."
+    },
+    {
+      "start": 35.0,
+      "end": 41.0,
+      "text": "I'll just wear it loose. 그냥 헐렁하게 입으려고."
+    },
+    {
+      "start": 41.0,
+      "end": 46.0,
+      "text": "Thanks Santa, oops. 고마워요 산타 할아버지, 아차."
+    }
+  ],
+  "episode_num": 2877,
+  "category": "여행",
+  "subtitle": "산타의 비밀을 알고 있던 아이",
+  "date": "2026.12.25",
+  "mp3_url": "https://pub-ef5af61fc5564c098e8eef8a73ed3fac.r2.dev/2877_여행_산타의_비밀을_알고_있던_아이_20261225.mp3"
+}
