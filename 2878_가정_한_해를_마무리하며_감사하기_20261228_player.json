@@ -1,0 +1,30 @@
+{
+  "audio": "extracted_20261228_090000_a5515300_mp3.mp3",
+  "script": [
+    {
+      "start": 0,
+      "end": 8.0,
+      "text": "You've worked so hard this year, honey. 여보, 올해 정말 고생 많았어."
+    },
+    {
+      "start": 11.0,
+      "end": 19.0,
+      "text": "Thanks for saying that. It means a lot. 그렇게 말해줘서 고마워. 정말 큰 힘이 되네."
+    },
+    {
+      "start": 24.0,
+      "end": 28.0,
+      "text": "You've been an awesome mum too. 당신은 정말 멋진 엄마이기도 했어."
+    },
+    {
+      "start": 38.0,
+      "end": 41.0,
+      "text": "Just know that I'm always proud of you. 내가 항상 당신을 자랑스러워한다는 것만 알아둬."
+    }
+  ],
+  "episode_num": 2878,
+  "category": "가정",
+  "subtitle": "한 해를 마무리하며 감사하기",
+  "date": "2026.12.28",
+  "mp3_url": "https://pub-ef5af61fc5564c098e8eef8a73ed3fac.r2.dev/2878_가정_한_해를_마무리하며_감사하기_20261228.mp3"
+}
