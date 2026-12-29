@@ -2,14 +2,24 @@
   "audio": "extracted_20260325_173000_33cfeea1_mp3.mp3",
   "script": [
     {
-      "start": 30.0,
-      "end": 44.0,
-      "text": "That's normal. Just make sure you learn from them. 그것은 정상입니다. 그들로부터 교훈을 얻으세요."
+      "start": 2.6,
+      "end": 14.66,
+      "text": "How was your first week at work? 출근 첫 주는 어땠어요?"
     },
     {
-      "start": 44.0,
-      "end": 56.0,
-      "text": "I hope I get better every day. 매일 나아지기를 바랍니다."
+      "start": 14.66,
+      "end": 22.66,
+      "text": "I made a few embarrassing mistakes. 부끄러운 실수를 좀 했어요."
+    },
+    {
+      "start": 22.66,
+      "end": 43.92,
+      "text": "That's normal. Just make sure you learn from them. 원래 다 그래요. 실수에서 배우기만 하면 돼요."
+    },
+    {
+      "start": 43.92,
+      "end": 51.24,
+      "text": "I hope I get better every day. 매일 더 나아졌으면 좋겠어요."
     }
   ],
   "episode_num": 2680,

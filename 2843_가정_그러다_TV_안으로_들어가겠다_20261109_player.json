@@ -2,29 +2,29 @@
   "audio": "extracted_20261109_090000_3917eed9_mp3.mp3",
   "script": [
     {
-      "start": 0,
-      "end": 4.5,
-      "text": ",  . TV   .  . ,  . TV   .  ."
-    },
-    {
       "start": 5.12,
       "end": 8.22,
-      "text": "Don't sit too close to the TV. Scoot back. TV에 너무 가까이 앉지 마. 뒤로 좀 물러나."
+      "text": "Don't sit too close to the TV. Scoot back. TV에 너무 가까이 앉지 마. 뒤로 물러나."
     },
     {
       "start": 12.86,
       "end": 15.3,
-      "text": "You don't want to wear glasses, do you? 안경 쓰기 싫지, 그렇지?"
+      "text": "You don't want to wear glasses, do you? 안경 쓰고 싶진 않지, 그렇지?"
     },
     {
       "start": 15.5,
-      "end": 19.98,
-      "text": "Right. ,      .   . 맞아. ,      .   ."
+      "end": 20.0,
+      "text": "Right. ,      .   . 맞아요. 하지만 여기서 더 잘 보여요."
     },
     {
-      "start": 55.56,
-      "end": 62.32,
-      "text": "Fine. I'll watch it from the sofa. 알았어. 소파에서 볼게."
+      "start": 36.39,
+      "end": 38.57,
+      "text": "But I can see better from here. 하지만 여기서 더 잘 보이는걸요."
+    },
+    {
+      "start": 59.56,
+      "end": 62.28,
+      "text": "Fine, I'll watch it from the sofa. 알았어요, 소파에서 볼게요."
     }
   ],
   "episode_num": 2843,

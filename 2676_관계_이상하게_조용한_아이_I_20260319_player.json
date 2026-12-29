@@ -2,11 +2,6 @@
   "audio": "extracted_20260319_173000_2708b9dc_mp3.mp3",
   "script": [
     {
-      "start": 0,
-      "end": 4.06,
-      "text": "Please do! 꼭 해주세요!"
-    },
-    {
       "start": 30.0,
       "end": 38.0,
       "text": "Is something bothering you? You can tell me. 뭔가 괴로운 일이 있나요? 당신은 나에게 말할 수 있습니다."
@@ -15,11 +10,6 @@
       "start": 42.0,
       "end": 52.0,
       "text": "I'm sorry. I don't feel like talking right now. 죄송합니다. 지금은 얘기할 기분이 아니에요."
-    },
-    {
-      "start": 60.0,
-      "end": 61.52,
-      "text": "I'm Lee Byung-jak. 저는 이병작입니다."
     }
   ],
   "episode_num": 2676,

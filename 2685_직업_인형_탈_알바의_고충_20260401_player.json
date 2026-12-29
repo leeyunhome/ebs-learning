@@ -2,14 +2,14 @@
   "audio": "extracted_20260401_173000_d4fbec31_mp3.mp3",
   "script": [
     {
-      "start": 0,
-      "end": 6.0,
-      "text": "I work part-time as a mascot in a big costume. 큰 의상을 입은 마스코트로 아르바이트를 하고 있어요."
+      "start": 0.37,
+      "end": 17.83,
+      "text": "I work part-time as a mascot in a big costume. 나 커다란 인형 탈 쓰고 마스코트 알바 해."
     },
     {
-      "start": 17.0,
-      "end": 21.0,
-      "text": "It must be boiling hot inside that thing. 그 안에는 끓어오르고 있을 거에요."
+      "start": 17.83,
+      "end": 26.71,
+      "text": "It must be boiling hot inside that thing. 그 안은 엄청 덥겠다."
     }
   ],
   "episode_num": 2685,

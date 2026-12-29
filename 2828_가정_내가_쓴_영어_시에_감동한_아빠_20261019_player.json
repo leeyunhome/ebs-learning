@@ -2,14 +2,39 @@
   "audio": "extracted_20261019_090000_a0e0e9f6_mp3.mp3",
   "script": [
     {
-      "start": 30.0,
-      "end": 41.0,
-      "text": "I'm impressed. It's not perfect, but it looks great. 정말 대단한걸. 완벽하진 않지만 아주 훌륭해."
+      "start": 0,
+      "end": 1.0,
+      "text": "Welcome to the walk. 산책 나온 걸 환영해."
     },
     {
-      "start": 45.0,
-      "end": 54.0,
-      "text": "Thanks Dad, I tried to use idioms. 고마워요 아빠, 관용구를 써보려고 노력했어요."
+      "start": 3.86,
+      "end": 14.01,
+      "text": "Did you write this poem by yourself? 이 시 네가 직접 쓴 거니?"
+    },
+    {
+      "start": 14.01,
+      "end": 15.77,
+      "text": "I did. 네, 제가 썼어요."
+    },
+    {
+      "start": 15.77,
+      "end": 30.26,
+      "text": "Writing in English is still not easy. 영어로 글 쓰는 건 아직 쉽지 않아요."
+    },
+    {
+      "start": 30.26,
+      "end": 31.88,
+      "text": "I'm impressed. 정말 대단하구나."
+    },
+    {
+      "start": 31.88,
+      "end": 40.17,
+      "text": "It's not perfect, but it looks great. 완벽하진 않지만, 아주 훌륭해."
+    },
+    {
+      "start": 40.17,
+      "end": 53.55,
+      "text": "Thanks, Dad. I tried to use idioms. 고마워요, 아빠. 관용구를 써보려고 했어요."
     }
   ],
   "episode_num": 2828,

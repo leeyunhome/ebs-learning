@@ -2,9 +2,24 @@
   "audio": "extracted_20261222_090000_917fff5f_mp3.mp3",
   "script": [
     {
-      "start": 30.0,
-      "end": 32.0,
-      "text": "a lot on the math test. 수학 시험에서 많이요."
+      "start": 0,
+      "end": 4.67,
+      "text": "How did you do on your finals? 기말고사 어떻게 봤어?"
+    },
+    {
+      "start": 12.06,
+      "end": 15.18,
+      "text": "I think I did okay except for geography. 지리 빼고는 괜찮게 본 것 같아."
+    },
+    {
+      "start": 25.66,
+      "end": 27.9,
+      "text": "I guessed a lot on the math test. 난 수학 시험에서 많이 찍었어."
+    },
+    {
+      "start": 35.84,
+      "end": 37.92,
+      "text": "Let's just keep our fingers crossed. 그냥 행운을 빌자."
     }
   ],
   "episode_num": 2874,

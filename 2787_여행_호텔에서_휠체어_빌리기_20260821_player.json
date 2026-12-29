@@ -2,14 +2,24 @@
   "audio": "extracted_20260821_090000_6fab1e81_mp3.mp3",
   "script": [
     {
-      "start": 30.0,
-      "end": 35.0,
-      "text": "Actually, he's staying with me in room 821. 사실 그분은 저랑 같이 821호에 묵고 계세요."
+      "start": 0,
+      "end": 11.35,
+      "text": "Can I get a wheelchair for my grandfather? 할아버지께서 쓰실 휠체어 좀 구할 수 있을까요?"
     },
     {
-      "start": 44.0,
-      "end": 49.0,
-      "text": "OK, let me know if you need a walker, too. 네, 보행기도 필요하시면 말씀해 주세요."
+      "start": 11.35,
+      "end": 30.62,
+      "text": "Definitely, I can bring it to his room. 그럼요, 할아버지 객실로 가져다 드릴게요."
+    },
+    {
+      "start": 30.62,
+      "end": 43.93,
+      "text": "Actually, he's staying with me in room 821. 아, 사실 할아버지께서는 저랑 같이 821호에 묵고 계세요."
+    },
+    {
+      "start": 43.93,
+      "end": 47.93,
+      "text": "Okay, let me know if you need a walker too. 알겠습니다. 혹시 보행기도 필요하시면 말씀해 주세요."
     }
   ],
   "episode_num": 2787,
