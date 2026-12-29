@@ -1,0 +1,25 @@
+{
+  "audio": "extracted_20261229_090000_803909e7_mp3.mp3",
+  "script": [
+    {
+      "start": 0,
+      "end": 7.0,
+      "text": "Why is the clothing store so packed? 옷가게에 왜 이렇게 사람이 많아?"
+    },
+    {
+      "start": 11.0,
+      "end": 18.0,
+      "text": "They're having a year-end sale. 연말 세일 중이거든."
+    },
+    {
+      "start": 23.0,
+      "end": 26.28,
+      "text": "Should we just browse for a bit? 그냥 잠깐 구경이나 할까?"
+    }
+  ],
+  "episode_num": 2879,
+  "category": "일상",
+  "subtitle": "뭔가 잘 통하는 엄마와 나",
+  "date": "2026.12.29",
+  "mp3_url": "https://pub-ef5af61fc5564c098e8eef8a73ed3fac.r2.dev/2879_일상_뭔가_잘_통하는_엄마와_나_20261229.mp3"
+}
