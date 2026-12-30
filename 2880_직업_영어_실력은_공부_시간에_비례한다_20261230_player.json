@@ -1,0 +1,30 @@
+{
+  "audio": "extracted_20261230_090000_0cf2c566_mp3.mp3",
+  "script": [
+    {
+      "start": 0.0,
+      "end": 9.44,
+      "text": "My English isn't improving quickly."
+    },
+    {
+      "start": 14.38,
+      "end": 21.86,
+      "text": "How many hours a day do you study?"
+    },
+    {
+      "start": 22.1,
+      "end": 34.85,
+      "text": "I study for at least 30 minutes."
+    },
+    {
+      "start": 39.08,
+      "end": 42.52,
+      "text": "English is all about repetition. Do more."
+    }
+  ],
+  "episode_num": 2880,
+  "category": "직업",
+  "subtitle": "영어 실력은 공부 시간에 비례한다",
+  "date": "2026.12.30",
+  "mp3_url": "https://pub-ef5af61fc5564c098e8eef8a73ed3fac.r2.dev/2880_직업_영어_실력은_공부_시간에_비례한다_20261230.mp3"
+}
