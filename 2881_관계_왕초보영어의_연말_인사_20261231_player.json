@@ -1,0 +1,30 @@
+{
+  "audio": "extracted_20261231_090000_38306dba_mp3.mp3",
+  "script": [
+    {
+      "start": 0.43,
+      "end": 7.94,
+      "text": "Thank you always for watching WCB English."
+    },
+    {
+      "start": 7.94,
+      "end": 20.54,
+      "text": "We appreciate you studying with us."
+    },
+    {
+      "start": 20.54,
+      "end": 31.4,
+      "text": "English doesn't have to be boring."
+    },
+    {
+      "start": 31.4,
+      "end": 42.0,
+      "text": "We will make it fun for all of you."
+    }
+  ],
+  "episode_num": 2881,
+  "category": "관계",
+  "subtitle": "왕초보영어의 연말 인사",
+  "date": "2026.12.31",
+  "mp3_url": "https://pub-ef5af61fc5564c098e8eef8a73ed3fac.r2.dev/2881_관계_왕초보영어의_연말_인사_20261231.mp3"
+}
