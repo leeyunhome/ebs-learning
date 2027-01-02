@@ -1,0 +1,55 @@
+{
+  "audio": "extracted_20270101_090000_bcd54b5c_mp3__dup20270102_200151.mp3",
+  "script": [
+    {
+      "start": 0.94,
+      "end": 8.8,
+      "text": "Excuse me, do you provide parking validation? 실례합니다, 주차 확인 되나요?"
+    },
+    {
+      "start": 14.21,
+      "end": 22.17,
+      "text": "What are the last four digits of your license plate? 차량 번호 끝 네 자리가 어떻게 되나요?"
+    },
+    {
+      "start": 29.36,
+      "end": 33.79,
+      "text": "Let me go and ask my dad. 가서 아빠한테 물어보고 올게요."
+    },
+    {
+      "start": 37.43,
+      "end": 44.46,
+      "text": "Take your time, I'm not going anywhere. 천천히 하세요, 저 어디 안 가니까요."
+    },
+    {
+      "start": 54.72,
+      "end": 59.24,
+      "text": "Do you, ,  ?   . 당신은, , 하나요?   ."
+    },
+    {
+      "start": 62.56,
+      "end": 65.22,
+      "text": "Do you work here? 여기서 일하세요?"
+    },
+    {
+      "start": 69.18,
+      "end": 70.96,
+      "text": "Do you go to school every day? 매일 학교에 가나요?"
+    },
+    {
+      "start": 71.06,
+      "end": 72.28,
+      "text": "Do you go to school?  ? 학교에 가나요?  ?"
+    },
+    {
+      "start": 72.84,
+      "end": 73.68,
+      "text": "Every day. 매일요."
+    }
+  ],
+  "episode_num": 2882,
+  "category": "여행",
+  "subtitle": "식당에서 주차 할인을 받자",
+  "date": "2027.01.01",
+  "mp3_url": "https://pub-ef5af61fc5564c098e8eef8a73ed3fac.r2.dev/2882_여행_식당에서_주차_할인을_받자_20270101.mp3"
+}
